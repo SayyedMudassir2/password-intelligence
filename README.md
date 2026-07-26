@@ -85,6 +85,14 @@ http://localhost:3000
 
 ---
 
+## 🌐 Live Demo
+
+Try the application here:
+
+https://password-intelligence.vercel.app/
+
+---
+
 ## Project Structure
 
 ```
